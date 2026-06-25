@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora de Autonomia</title>
+</head>
+<body>
+
+    <h1>Calculadora de Autonomia de Viagem</h1>
+
+    <body>
+        <div class="container">
+    
+            <h1>🔋 Calculadora de Autonomia</h1>
+    
+            <form action="/" method="POST">
+    
+                <label>Consumo do veículo (km/kWh)</label>
+                <input type="number" name="consumo" step="0.1" required>
+    
+                <label>Energia disponível na bateria (kWh)</label>
+                <input type="number" name="energia" step="0.1" required>
+    
+                <button type="submit">Calcular Viagem</button>
+    
+            </form>
+    
+            <% if (distancia !== null) { %>
+                <div class="resultado">
+                    <%= distancia %> km
+                </div>
+            <% } %>
+    
+        </div>
+    </body>
+
+</html>
